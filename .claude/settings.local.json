@@ -5,7 +5,12 @@
       "Bash(gh --version:*)",
       "Bash(dir:*)",
       "Bash(git init:*)",
-      "Bash(gh repo create:*)"
+      "Bash(gh repo create:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(dotnet run)",
+      "Bash(curl:*)",
+      "Bash(taskkill:*)"
     ]
   }
 }
