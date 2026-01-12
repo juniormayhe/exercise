@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command:*)",
+      "Bash(gh --version:*)",
+      "Bash(dir:*)",
+      "Bash(git init:*)",
+      "Bash(gh repo create:*)"
+    ]
+  }
+}
