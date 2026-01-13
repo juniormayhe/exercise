@@ -2,10 +2,19 @@
 
 ## Frontend
 
-- create frontend app and run it to test
+if you want to create your react project from scratch use `npx create-react-app frontend --template typescript`
+
+### To run the project
+
+If you have never run this before:
 
 ```sh
-npx create-react-app frontend --template typescript
+npm install
+```
+
+if you already installed dependencies:
+
+```sh
 npm start
 ```
 
